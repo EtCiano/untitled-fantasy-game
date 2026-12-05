@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://binjdjk33yl7o"]
+
+[ext_resource type="Texture2D" uid="uid://cbgffkcymlim3" path="res://icon.svg" id="1_davhp"]
+[ext_resource type="Script" uid="uid://vum71ite5q8w" path="res://scripts/entidade/data.gd" id="2_4gcdm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(128, 128)
+
+[node name="Entidade" type="Node2D" unique_id=2099397241]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1470640029]
+texture = ExtResource("1_davhp")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1235535867]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1587715305]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Data" type="Node" parent="." unique_id=1089434293]
+script = ExtResource("2_4gcdm")
