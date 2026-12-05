@@ -14,6 +14,11 @@ config/name="Untitled Fantasy Game"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Data="*uid://cx16dhk0smrc7"
+GlobalEnv="*uid://bpylkdcneqih3"
+
 [display]
 
 window/stretch/mode="canvas_items"

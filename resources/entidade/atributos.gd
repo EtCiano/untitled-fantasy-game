@@ -8,6 +8,14 @@ extends Resource
 @export var SAB : int
 @export var CAR : int
 
+func _init(pFOR: int, pDEX: int, pCON: int, pINT: int, pSAB: int, pCAR: int) -> void:
+	FOR = pFOR
+	DEX = pDEX
+	CON = pCON
+	INT = pINT
+	SAB = pSAB
+	CAR = pCAR
+
 func mod(valor):
 	return ((valor-(valor%2))/2)-5
 
