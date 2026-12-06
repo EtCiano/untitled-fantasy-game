@@ -1,9 +1,9 @@
-class_name Tiferino
+class_name EspHumano
 extends Especie
 
 func _init(pTamanho: GlobalEnv.Tamanhos = GlobalEnv.Tamanhos.medio) -> void:
 	super(
-		"Tiferino",
+		"Humano",
 		GlobalEnv.Tipos.humanoide,
 		pTamanho,
 		30,

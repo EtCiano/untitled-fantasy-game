@@ -1,11 +1,11 @@
-class_name Gnomo
+class_name EspAnao
 extends Especie
 
 func _init() -> void:
 	super(
-		"Gnomo",
+		"Anão",
 		GlobalEnv.Tipos.humanoide,
-		GlobalEnv.Tamanhos.pequeno,
+		GlobalEnv.Tamanhos.medio,
 		30,
 		#"descrição",
 		# TRAÇOS AQUI

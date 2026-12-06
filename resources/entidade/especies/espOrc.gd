@@ -1,11 +1,11 @@
-class_name Pequenino
+class_name EspOrc
 extends Especie
 
 func _init() -> void:
 	super(
-		"Pequenino",
+		"Orc",
 		GlobalEnv.Tipos.humanoide,
-		GlobalEnv.Tamanhos.pequeno,
+		GlobalEnv.Tamanhos.medio,
 		30,
 		#"descrição",
 		# TRAÇOS AQUI

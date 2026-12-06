@@ -5,9 +5,7 @@ var asset: Texture2D
 var formatoHitBox: Shape2D
 
 var nome: String
-var nivel: int = 1
 var titulo: String = ""
-var xp: int = 0
 
 var atrb: Atributos
 
@@ -15,18 +13,13 @@ var skills: Dictionary
 
 var salvaguardas: Dictionary
 
-var bonus_prof: int = 2
-
 var especie: Especie
+
+var classe: Classe
 
 var percp_passiva: int
 
-func _init(
-	pNome: String,
-	pAtributos: Atributos,
-	pEspecie,
-	pClasse
-) -> void:
+func _init(pNome: String, pAtributos: Atributos, pEspecie: Especie, pClasse: Classe) -> void:
 	nome = pNome
 	atrb = pAtributos
 	
@@ -61,9 +54,10 @@ func _init(
 	}
 	
 	especie = pEspecie
+	classe = pClasse
 		
 func mod_atrb(atributo_nome):
-	return skills[atributo_nome].mod_atributo() + (bonus_prof if skills[atributo_nome].treinada else 0)
+	return skills[atributo_nome].mod_atributo() + (classe.bonus_prof if skills[atributo_nome].treinada else 0)
 
 #func invocar_token(node_pai: Node):
 	#pass

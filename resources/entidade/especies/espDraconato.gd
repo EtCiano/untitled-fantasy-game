@@ -1,4 +1,4 @@
-class_name Draconato
+class_name EspDraconato
 extends Especie
 
 #pNome: String = "",

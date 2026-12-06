@@ -7,7 +7,7 @@ var velocidade: float
 
 var nome: String
 #var descricao: String
-#var tracos: Array[Tracos] 
+var tracos: Array[Traco] 
 
 func _init(
 	pNome: String = "",
@@ -15,7 +15,7 @@ func _init(
 	pTamanho: GlobalEnv.Tamanhos = GlobalEnv.Tamanhos.medio,
 	pVelocidade: float = 30,
 	#pDescricao: String = "",
-	#...pTracos: Array
+	...pTracos: Array
 ) -> void:
 	tipo = pTipo
 	tamanho = pTamanho
@@ -24,5 +24,5 @@ func _init(
 	nome = pNome
 	#descricao = pDescricao
 	
-	#for x: Tracos in pTracos:
-		#tracos.append(x)
+	for x: Traco in pTracos:
+		tracos.append(x)
